@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Download Portal</title>
+</head>
+<body style="font-family: Arial, sans-serif; text-align: center; margin-top: 60px;">
+  <h2>फ़ाइल डाउनलोड</h2>
+  <p>पासवर्ड डालने के बाद डाउनलोड लिंक दिखेगा।</p>
+  <input id="pw" type="password" placeholder="पासवर्ड डालें" />
+  <button onclick="unlock()">अनलॉक करें</button>
+  <div id="dl" style="margin-top: 20px;"></div>
+  <script>
+    function unlock() {
+      const val = document.getElementById("pw").value;
+      if (val === "1234") {
+        document.getElementById("dl").innerHTML =
+          '<a href="YOUR_RELEASE_ZIP_LINK" download>यहाँ से डाउनलोड करें</a>';
+      } else {
+        document.getElementById("dl").innerText = "गलत पासवर्ड";
+      }
+    }
+  </script>
+</body>
+</html>
